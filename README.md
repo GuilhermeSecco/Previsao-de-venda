@@ -60,6 +60,10 @@ Fonte: [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets
 
     Matriz de confusão
 
+### Graficos comparativos:
+
+<img src="https://github.com/GuilhermeSecco/Previsao-de-vendas/blob/main/comparacao_modelos_svm.png?raw=true"/>
+
 ### Resultados resumidos:
 
   ||Modelo 1|Modelo 2|Modelo 3|Modelo 4|
